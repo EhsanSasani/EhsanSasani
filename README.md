@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Ehsan 👋
 
-<!--
-**EhsanSasani/EhsanSasani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Python developer focused on backend development and real-world applications.
 
-Here are some ideas to get you started:
+## 🚀 Skills
+- Python
+- Django
+- HTML / CSS
+- SQLite / PostgreSQL
+- Basic JavaScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Currently Working On
+- Building a Django-based catalog website (ZAAD)
+- Improving backend architecture skills
+
+## 📫 Contact
+- Email: your-email@example.com
