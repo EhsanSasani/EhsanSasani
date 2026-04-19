@@ -14,4 +14,4 @@ Python developer focused on backend development and real-world applications.
 - Improving backend architecture skills
 
 ## 📫 Contact
-- Email: your-email@example.com
+- Email: Ehsan.sasani2010@gmail.com
